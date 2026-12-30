@@ -12,9 +12,6 @@ Fantasy XIII's battles as a guide.
   Whoever the target is attacking stays where they are. The steps get a little longer in long fights.
 - **Your party leader** steps back too, but only while you aren't moving them. Moving them always comes first.
 
-It goes well with the [Immersive Camera Mod](https://github.com/moonanon/ffxii-immersive-camera), which changes the overworld
-and battle cameras. Neither mod needs the other.
-
 ## Ranged and magic users are slightly nerfed
 
 They keep a minimum distance, so they sometimes spend time stepping back before they attack. Enemies with ranged weapons or
@@ -25,6 +22,16 @@ magic follow the same rules, unless you turn that off below.
 - This is an early version, tested in a handful of areas. Distances may still change.
 - In narrow places there may be no room to step back. They then attack from where they stand.
 - Very large enemies don't move.
+
+## Companion mods
+
+These are separate mods that go well with this one. None of them needs the others.
+
+- [Immersive Camera](https://github.com/moonanon/ffxii-immersive-camera): changes the overworld and battle cameras to be more reminiscent of Final
+  Fantasy XIII and later games.
+- [Battle Queue](https://github.com/moonanon/ffxii-tza-battle-queue): lets you queue up commands for each party member in battle.
+- [Battle Music](https://github.com/moonanon/ffxii-tza-battle-music): gives normal fights their own battle music.
+- [Hybrid Job Titles](https://github.com/moonanon/ffxii-tza-job-combination-titles): shows one title for a character's two jobs.
 
 ## Installation
 
